@@ -59,6 +59,14 @@ Jianing Chu, Xuran Meng, Shuxun Yang, Libo Qin, Yue Zhang, Wei Ye, Shikun Zhang.
 
 *Findings of the Association for Computational Linguistics: EMNLP, 2026.*
 
+### When Robustness is Not Enough: Challenging LLMs with Structural Variants to Expose Reasoning-Pathway Overfitting
+
+**Xin Wang** <span style="color: #b31b1b;">(First Author)</span>, Cunxiang Wang,
+Keyu Chen, Renzhao Liang, Bo Jia, Minlie Huang.
+
+*AAAI Conference on Artificial Intelligence (AAAI), 2027. Accepted.*
+[[Dataset](https://github.com/xinwang0/ReasonDiag)]
+
 ### [GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models](https://arxiv.org/abs/2508.06471)
 
 GLM-4.5 Team, including **Xin Wang**.
