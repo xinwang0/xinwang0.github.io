@@ -54,8 +54,8 @@ Jianing Chu, Xuran Meng, Shuxun Yang, Libo Qin, Yue Zhang, Wei Ye, Shikun Zhang.
 
 ### [RewardPartial: A Completion Potential Evaluation Framework for Truncated Best-of-N Paradigm](https://aclanthology.org/2026.findings-emnlp.488/)
 
-**Xin Wang**, Yidong Wang, Qiufeng Wang, Bo Jia, Yilin Niu, Jie Tang, Cunxiang Wang.
-<span style="color: #b31b1b;">(First Author)</span>
+**Xin Wang** <span style="color: #b31b1b;">(First Author)</span>, Yidong Wang,
+Qiufeng Wang, Bo Jia, Yilin Niu, Jie Tang, Cunxiang Wang.
 
 *Findings of the Association for Computational Linguistics: EMNLP, 2026.*
 
